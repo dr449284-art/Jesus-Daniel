@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#263d31">
+  <meta name="description" content="Guía educativa sobre la hierba del sapo (Eryngium heterophyllum): identificación botánica, usos tradicionales y precauciones.">
+  <title>Hierba del Sapo | Guía botánica y tradición</title>
+  <style>
+    :root {
+      --forest: #263d31;
+      --forest-2: #385545;
+      --sage: #87977c;
+      --sage-light: #e7ece2;
+      --cream: #f6f3e9;
+      --paper: #fffdf7;
+      --earth: #a66f4e;
+      --ink: #25332b;
+      --muted: #68746a;
+      --line: #dce1d5;
+      --warning: #fff1df;
+      --warning-ink: #70431f;
+      --shadow: 0 18px 50px rgba(38,61,49,.09);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0; background: var(--cream); color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    .container { width: min(1120px, calc(100% - 42px)); margin-inline: auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20; background: rgba(246,243,233,.94);
+      backdrop-filter: blur(14px); border-bottom: 1px solid rgba(38,61,49,.10);
+    }
+    .nav-wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 800; letter-spacing: -.03em; color: var(--forest); }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--forest); color: var(--cream); font-size: 19px; }
+    .nav-links { display: flex; align-items: center; gap: 25px; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: .91rem; font-weight: 650; transition: color .2s; }
+    .nav-links a:hover { color: var(--earth); }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: var(--paper); color: var(--forest); border-radius: 12px; padding: 9px 12px; font: inherit; cursor: pointer; }
+    .hero {
+      position: relative; overflow: hidden; min-height: 590px; display: flex; align-items: center;
+      background: linear-gradient(90deg, rgba(25,49,37,.94) 0%, rgba(34,61,45,.86) 52%, rgba(34,61,45,.18) 100%),
+      url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=2000&q=85") center/cover;
+      color: #fffdf7;
+    }
+    .hero::after { content: ""; position: absolute; width: 460px; height: 460px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; right: 8%; top: 15%; box-shadow: 0 0 0 35px rgba(255,255,255,.035), 0 0 0 70px rgba(255,255,255,.025); }
+    .hero-content { position: relative; z-index: 1; max-width: 710px; padding-block: 90px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: .75rem; font-weight: 800; color: #d7dfc9; }
+    h1, h2, h3 { line-height: 1.15; letter-spacing: -.04em; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.8rem, 6vw, 5.2rem); font-weight: 500; margin: 20px 0; }
+    h1 em { color: #d4dfc6; font-weight: 400; }
+    .hero p { max-width: 610px; color: #e8eee3; font-size: 1.12rem; }
+    .button { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 13px 20px; border-radius: 999px; background: #e7d7bd; color: var(--forest); font-weight: 800; text-decoration: none; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); background: #f3e8d6; }
+    .hero-note { margin-top: 25px; color: #d5dfd1; font-size: .82rem; }
+    section { padding: 92px 0; }
+    .section-head { max-width: 700px; margin-bottom: 42px; }
+    .kicker { color: var(--earth); text-transform: uppercase; letter-spacing: .16em; font-weight: 850; font-size: .73rem; }
+    h2 { font-family: Georgia, "Times New Roman", serif; color: var(--forest); font-size: clamp(2.15rem, 4vw, 3.4rem); font-weight: 500; margin: 12px 0 15px; }
+    .section-head p { color: var(--muted); margin: 0; font-size: 1.04rem; }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .plant-visual { min-height: 420px; border-radius: var(--radius); overflow: hidden; position: relative; background: #d8dfcf; box-shadow: var(--shadow); }
+    .plant-visual img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; display: block; }
+    .image-caption { position: absolute; bottom: 16px; left: 16px; right: 16px; background: rgba(255,253,247,.92); padding: 11px 14px; border-radius: 12px; color: var(--muted); font-size: .78rem; }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px; }
+    .fact { background: var(--paper); border: 1px solid var(--line); padding: 17px; border-radius: 15px; }
+    .fact small { display: block; color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+    .fact strong { color: var(--forest); display: block; margin-top: 5px; }
+    .botany { background: var(--paper); }
+    .botany-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .info-card { padding: 25px; border: 1px solid var(--line); border-radius: 18px; background: #fffefa; }
+    .info-card .number { color: var(--earth); font-family: Georgia, serif; font-size: 1.8rem; }
+    .info-card h3 { color: var(--forest); font-size: 1.15rem; margin: 10px 0; }
+    .info-card p { color: var(--muted); font-size: .94rem; margin: 0; }
+    .caution-inline { margin-top: 25px; padding: 18px 21px; border-left: 4px solid var(--earth); background: var(--cream); border-radius: 0 14px 14px 0; color: var(--muted); }
+    .uses-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .use-card { background: var(--sage-light); padding: 27px; border-radius: 18px; }
+    .use-card .symbol { font-size: 1.7rem; }
+    .use-card h3 { color: var(--forest); margin: 12px 0 8px; font-size: 1.18rem; }
+    .use-card p { color: #536257; margin: 0; font-size: .94rem; }
+    .label { display: inline-block; margin-top: 17px; padding: 5px 9px; border-radius: 99px; background: rgba(38,61,49,.09); color: var(--forest); font-size: .7rem; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; }
+    .warning { background: var(--warning); color: var(--warning-ink); border: 1px solid #efd6b6; border-radius: var(--radius); padding: 30px; margin-top: 26px; }
+    .warning h3 { font-size: 1.4rem; margin: 0 0 10px; color: #75491f; }
+    .warning p, .warning li { color: #765638; }
+    .warning ul { margin-bottom: 0; padding-left: 20px; }
+    .preparation { background: var(--forest); color: #f8f5eb; }
+    .preparation h2 { color: #f8f5eb; }
+    .preparation .section-head p { color: #d4dfd1; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: steps; }
+    .step { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 17px; padding: 24px; }
+    .step::before { counter-increment: steps; content: "0" counter(steps); display: block; color: #d6c2a1; font-family: Georgia,serif; font-size: 1.8rem; margin-bottom: 18px; }
+    .step h3 { margin: 0 0 9px; font-size: 1.08rem; }
+    .step p { margin: 0; color: #d4dfd1; font-size: .92rem; }
+    .prep-alert { margin-top: 25px; padding: 18px 20px; background: rgba(255,255,255,.10); border-radius: 14px; color: #f3e7d2; }
+    .faq-list { max-width: 850px; }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-question { width: 100%; text-align: left; border: 0; background: transparent; padding: 22px 4px; display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--forest); font: inherit; font-weight: 800; cursor: pointer; }
+    .faq-question span:last-child { font-size: 1.4rem; transition: transform .2s; }
+    .faq-question[aria-expanded="true"] span:last-child { transform: rotate(45deg); }
+    .faq-answer { display: none; padding: 0 40px 22px 4px; color: var(--muted); }
+    .faq-answer.open { display: block; }
+    .sources { background: var(--sage-light); padding: 35px; border-radius: var(--radius); margin-top: 40px; }
+    .sources h3 { color: var(--forest); margin-top: 0; }
+    .sources ol { margin-bottom: 0; padding-left: 20px; color: var(--muted); }
+    .sources a { color: var(--forest-2); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    footer { background: #1d3026; color: #d8e0d5; padding: 40px 0; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 35px; }
+    footer strong { color: #fffdf7; }
+    footer p { max-width: 760px; margin: 8px 0; font-size: .88rem; color: #c2cec1; }
+    .copyright { white-space: nowrap; color: #c2cec1; font-size: .85rem; }
+    @media (max-width: 800px) {
+      .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; padding: 20px 24px 25px; background: var(--cream); border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 16px; }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: inline-flex; }
+      .hero { min-height: 540px; background-position: 58% center; }
+      .hero::after { right: -220px; }
+      .intro-grid { grid-template-columns: 1fr; gap: 30px; }
+      .plant-visual, .plant-visual img { min-height: 330px; }
+      .botany-grid, .uses-grid { grid-template-columns: 1fr 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (max-width: 540px) {
+      .container { width: min(100% - 30px, 1120px); }
+      section { padding: 68px 0; }
+      .hero-content { padding-block: 75px; }
+      .hero p { font-size: 1rem; }
+      .botany-grid, .uses-grid, .facts { grid-template-columns: 1fr; }
+      .info-card, .use-card { padding: 22px; }
+      .warning { padding: 23px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Hierba del Sapo, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">✿</span><span>Herbario de México</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menú ☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#identificacion">Identificación</a>
+        <a href="#usos">Usos tradicionales</a>
+        <a href="#preparacion">Preparación</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="eyebrow">Botánica · Herbolaria tradicional mexicana</div>
+        <h1>Hierba del Sapo<br><em>Eryngium heterophyllum</em></h1>
+        <p>Una planta nativa de México cuyo conocimiento forma parte de la tradición herbolaria de distintas comunidades. Conoce cómo se describe, dónde crece y qué precauciones deben acompañar cualquier conversación sobre sus usos.</p>
+        <a class="button" href="#identificacion">Explorar la planta <span aria-hidden="true">↘</span></a>
+        <div class="hero-note">Guía de divulgación botánica · Información educativa</div>
+      </div>
+    </section>
+
+    <section id="identificacion">
+      <div class="container intro-grid">
+        <div>
+          <div class="kicker">01 / Conócela</div>
+          <h2>Una especie, muchos saberes locales</h2>
+          <p>La hierba del sapo es el nombre común registrado para <em>Eryngium heterophyllum</em> Engelm., una planta herbácea perenne de la familia <strong>Apiaceae</strong>, la misma familia botánica del apio y la zanahoria.</p>
+          <p>Su presencia se ha documentado en distintas regiones de México, especialmente en pastizales, matorrales, vegetación secundaria y zonas de transición con bosques de encino. También puede encontrarse en ambientes abiertos y relativamente secos.</p>
+          <div class="facts">
+            <div class="fact"><small>Nombre científico</small><strong><em>Eryngium heterophyllum</em></strong></div>
+            <div class="fact"><small>Familia</small><strong>Apiaceae</strong></div>
+            <div class="fact"><small>Tipo de planta</small><strong>Herbácea perenne</strong></div>
+            <div class="fact"><small>Distribución</small><strong>México y sur de EE. UU.</strong></div>
+          </div>
+        </div>
+        <figure class="plant-visual">
+          <img src="https://bdi.conabio.gob.mx/fotoweb/archives/5023-Plantas/Plantas/JCSM071%20Eryngium%20heterophyllum.jpg.info" alt="Registro fotográfico de Eryngium heterophyllum en la base de datos de CONABIO" onerror="this.style.display='none'; this.parentElement.style.background='#d8dfcf';">
+          <figcaption class="image-caption">Referencia fotográfica y taxonómica: CONABIO. La identificación de campo requiere revisar varios rasgos, no solo una fotografía.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="botany">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">02 / Identificación botánica</div>
+          <h2>¿Cómo reconocerla?</h2>
+          <p>La forma de las hojas y de las inflorescencias ayuda a describirla, pero no basta para confirmar una identificación por cuenta propia.</p>
+        </div>
+        <div class="botany-grid">
+          <article class="info-card"><div class="number">01</div><h3>Hojas</h3><p>Presenta una roseta de hojas basales alargadas, rígidas y con bordes dentados o espinosos. Las hojas superiores pueden ser más pequeñas y sentadas sobre el tallo.</p></article>
+          <article class="info-card"><div class="number">02</div><h3>Tallos y porte</h3><p>Es una hierba perenne de porte generalmente bajo. Las descripciones botánicas reportan variación de tamaño y forma según el ejemplar y las condiciones del sitio.</p></article>
+          <article class="info-card"><div class="number">03</div><h3>Flores y cabezuelas</h3><p>Sus flores pequeñas se agrupan en cabezuelas compactas, con brácteas rígidas alrededor. Pueden presentar tonos verdosos, azulados o blanquecinos.</p></article>
+        </div>
+        <div class="caution-inline"><strong>Precaución de identificación:</strong> el nombre “hierba del sapo” también se aplica localmente a otras especies de <em>Eryngium</em>. Algunas pueden parecerse entre sí. No recolectes ni consumas una planta basándote únicamente en su nombre común o en una imagen; solicita la revisión de una persona especialista.</div>
+      </div>
+    </section>
+
+    <section id="usos">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">03 / Memoria herbolaria</div>
+          <h2>Usos tradicionales y propiedades atribuidas</h2>
+          <p>En fuentes etnobotánicas mexicanas se registran distintos usos populares. Estos registros describen prácticas culturales; no demuestran por sí mismos que la planta sea eficaz o segura para tratar enfermedades.</p>
+        </div>
+        <div class="uses-grid">
+          <article class="use-card"><div class="symbol" aria-hidden="true">◌</div><h3>Bienestar digestivo</h3><p>Algunas recopilaciones regionales mencionan su uso tradicional para molestias estomacales y para lo que popularmente se conoce como “bilis”.</p><span class="label">Uso documentado</span></article>
+          <article class="use-card"><div class="symbol" aria-hidden="true">⌁</div><h3>Vías urinarias y riñones</h3><p>En la herbolaria popular se ha mencionado para el “mal de orín” y padecimientos que las comunidades relacionan con los riñones.</p><span class="label">Uso documentado</span></article>
+          <article class="use-card"><div class="symbol" aria-hidden="true">✳</div><h3>Otros usos populares</h3><p>También aparecen referencias tradicionales a tos, várices y molestias diversas. Las indicaciones varían entre comunidades y publicaciones.</p><span class="label">Uso documentado</span></article>
+        </div>
+        <aside class="warning" aria-labelledby="warningTitle">
+          <h3 id="warningTitle">Precauciones y consulta médica</h3>
+          <p><strong>Que una planta se use tradicionalmente no significa que su eficacia y seguridad estén comprobadas.</strong> La información científica disponible sobre esta especie no permite recomendarla como tratamiento para enfermedades renales, biliares, digestivas ni para controlar colesterol, presión arterial o glucosa.</p>
+          <ul>
+            <li>No la utilices como sustituto de medicamentos, análisis o atención profesional.</li>
+            <li>Durante el embarazo o la lactancia, evita su uso medicinal salvo indicación expresa de un profesional de salud.</li>
+            <li>Si tomas medicamentos o tienes alguna enfermedad, consulta a un médico o farmacéutico antes de considerar cualquier preparado herbal.</li>
+            <li>No consumas ejemplares silvestres sin identificación experta. La confusión entre especies puede ser peligrosa.</li>
+            <li>Si aparece una reacción inesperada después de usar cualquier planta, suspende su uso y busca orientación médica.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="preparation" id="preparacion">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" style="color:#d6c2a1">04 / Práctica tradicional</div>
+          <h2>¿Cómo se describe su preparación?</h2>
+          <p>En publicaciones etnobotánicas se menciona el cocimiento como una forma tradicional de preparación. La siguiente secuencia explica el método como referencia cultural, no como receta para beber.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><h3>Reconocimiento</h3><p>La fuente vegetal debe estar identificada por una persona capacitada. No recolectes plantas para preparar remedios si existe duda sobre la especie.</p></article>
+          <article class="step"><h3>Registro de la práctica</h3><p>Documenta qué parte de la planta describe la fuente consultada y cómo se denomina localmente el preparado. Las prácticas no son iguales en todas las regiones.</p></article>
+          <article class="step"><h3>Preparación descrita</h3><p>El “cocimiento” tradicional consiste, en términos generales, en calentar material vegetal en agua. No se indican cantidades, tiempos ni dosis para consumo porque no existe una pauta clínica segura establecida.</p></article>
+        </div>
+        <div class="prep-alert"><strong>Importante:</strong> no uses esta descripción para preparar una bebida medicinal ni calcules una dosis por tu cuenta. Las cantidades que aparecen en recetarios tradicionales no equivalen a dosis validadas mediante estudios clínicos y pueden no ser adecuadas para todas las personas.</div>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">05 / Dudas comunes</div>
+          <h2>Preguntas frecuentes</h2>
+          <p>Respuestas breves para distinguir la tradición, la identificación botánica y el uso responsable.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span>¿La hierba del sapo cura los problemas de riñón?</span><span aria-hidden="true">＋</span></button>
+            <div class="faq-answer"><p>No hay evidencia clínica suficiente para afirmar que <em>Eryngium heterophyllum</em> cure enfermedades renales. Su uso para moles
